@@ -1,0 +1,89 @@
+function Contact() {
+    return (
+        <div
+            className="min-h-screen text-gray-100 px-4 py-8 md:px-6 md:py-12 lg:py-16 bg-neutral-950 bg-cover bg-center bg-no-repeat relative"
+            style={{ 
+                backgroundImage: "url('/img/contactbackground.png')",
+                
+                filter: "brightness(0.9)" 
+            }}
+        >
+            
+            <div className="absolute inset-0 bg-black/60 -z-10"></div>
+            
+            <div className="relative z-10 max-w-6xl mx-auto">
+
+                <h1
+                    className="text-3xl md:text-4xl lg:text-5xl font-bold text-center text-red-500 mb-8 md:mb-12 tracking-wider uppercase px-6 py-3 w-fit mx-auto"
+                    style={{ textShadow: "0 2px 15px rgba(255,0,0,0.5)" }}
+                >
+                    Contacto y Localización
+                </h1>
+
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8">
+                
+                    <section className="bg-neutral-900/40 border border-red-900/50 p-6 md:p-8 rounded-lg shadow-2xl backdrop-blur-sm">
+                        <h2 className="text-xl md:text-2xl font-bold text-red-500 mb-4 md:mb-6">
+                            Contáctanos
+                        </h2>
+                        <div className="space-y-3 md:space-y-4">
+                            <p className="text-gray-300 text-sm md:text-base">
+                                <span className="text-red-400 font-semibold">Email: </span>
+                                contact@theomen-video.club
+                            </p>
+                            <p className="text-gray-300 text-sm md:text-base">
+                                <span className="text-red-400 font-semibold">Telefóno: </span>
+                                +34 (666) 1900-666
+                            </p>
+                        </div>
+                    </section>
+
+                    <section className="bg-neutral-900/40 border border-red-900/50 p-6 md:p-8 rounded-lg shadow-2xl backdrop-blur-sm">
+                        <h2 className="text-xl md:text-2xl font-bold text-red-500 mb-4 md:mb-6">
+                            Nuestra localización
+                        </h2>
+                        <div className="space-y-3 md:space-y-4">
+                            <p className="text-gray-300 text-sm md:text-base">
+                                <span className="text-red-400 font-semibold">Dirección: </span>
+                                Carrer del Bisbe, casa de la bruixa, 08007 BCN
+                            </p>
+                            <p className="text-gray-300 text-sm md:text-base">
+                                <span className="text-red-400 font-semibold">Coordenadas: </span>
+                                41.3833566° N, 2.175549° W
+                            </p>
+                        </div>
+                    </section>
+                </div>
+
+                <section className="mt-6 md:mt-8">
+                    
+                    <div className="bg-transparent p-0 rounded-lg overflow-hidden">
+                        <h2 className="text-xl md:text-2xl font-bold text-red-500 mb-4 md:mb-6 text-center">
+                            Encuéntranos
+                        </h2>
+                        <div className="h-64 md:h-80 lg:h-96 w-full flex items-center justify-center relative overflow-hidden">
+                            
+                            <div className="w-full h-full relative z-10">
+                                <a
+                                    href="https://maps.app.goo.gl/mgv2oy2nQC21Mn9E7"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="block w-full h-full grayscale hover:grayscale-0 transition duration-500"
+                                >
+                                    <img
+                                        src="/img/image1.png"
+                                        alt="Ver nuestra ubicación en Google Maps"
+                                        className="w-full h-full object-contain"
+                                        loading="lazy"
+                                    />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    );
+}
+
+export default Contact;
